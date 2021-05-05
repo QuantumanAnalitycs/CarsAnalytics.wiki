@@ -1,2 +1,6 @@
-# CarsAnalytics
-Bienvenidos al repositorio wiki de CarsAnalytics!
+## Bienvenidos al repositorio wiki de CarsAnalytics!
+
+### Instalación
+
+[Instalación](Instalación)
+
